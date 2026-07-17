@@ -2,7 +2,7 @@
 
 ## Overview
 This is a software-defined Composite Video Baseband Signal (CVBS) encoder.  
-It can generate PAL/NTSC signals out of pictures. 
+It is highly modular as the signal is generated from separate elements (frames, lines, separate pulses).
 SECAM not implemented yet. 
 
 ## Dependencies
@@ -18,9 +18,9 @@ SECAM not implemented yet.
 - numpy
 - numba
 
-
 ## Usage
 This encoder comes with a tool that takes videos or pictures and generates a signal. But frames can be generated manually.
+
 Frame gen usage:
 gen_frame(frame_rgb, logo_img=None, color=True, progress=False, emph=True, filt=False, glob_sample=0):
 1. frame_rgb - the image to convert. It has to be a RGB numpy array  
@@ -35,4 +35,9 @@ gen_frame(frame_rgb, logo_img=None, color=True, progress=False, emph=True, filt=
 If that is not enough you can individually use gen_field1 and gen_field2.
 
 ## Screenshots/Videos
+
+### NTSC full frame and video example
+![Frame](examples/frame_ntsc_source_ar43_1_ntsc2.png)  
+
+
 

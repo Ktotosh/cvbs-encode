@@ -38,6 +38,8 @@ If that is not enough you can individually use gen_field1 and gen_field2.
 
 ### NTSC full frame and video example
 ![Frame](examples/frame_ntsc_source_ar43_1_ntsc2.png)  
-![Frame](examples/ntsc2.mov)  
+<img width="720" height="480" alt="ezgif-19e494ceb11ce644" src="https://github.com/user-attachments/assets/944a58bc-9369-417e-80ba-3c3906efb088" />
 
-
+### PAL full frame and video example
+![Frame](examples/frame_pal_source_ar43_1_pal2.png)  
+<img width="720" height="576" alt="ezgif-1353e1ff719a1777" src="https://github.com/user-attachments/assets/252796f6-fe87-4482-9089-397bab363b9d" />

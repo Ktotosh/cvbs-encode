@@ -3,7 +3,7 @@
 ## Overview
 This is a software-defined Composite Video Baseband Signal (CVBS) encoder.  
 It is highly modular as the signal is generated from separate elements (frames, lines, separate pulses).  
-Supports PAL and NTSC. SECAM not supported yet.
+Supports PAL and NTSC. SECAM not supported yet.  
 This project also includes a free PCM/IMA ADPCM encoder so it doesn't rely on FFmpeg or anything external.
 
 ## Dependencies

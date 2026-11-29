@@ -113,9 +113,13 @@ def main():
         print("No file chosen")
         return
 
-    sys_choice = input("Select standard (1 - NTSC, 2 - PAL): ").strip()
-    is_pal_selected = True if sys_choice == "2" else False
-    cvbsgen.set_video_system(pal=is_pal_selected)
+    sys_choice = input("Select standard (1 - NTSC, 2 - PAL, 3 - SECAM): ").strip()
+    if sys_choice == "3":
+        cvbsgen.set_video_system(secam=True)
+    elif sys_choice == "2":
+        cvbsgen.set_video_system(pal=True)
+    else:
+        cvbsgen.set_video_system(pal=False, secam=False)
         
     print("Input the frame count (only applies to static images). A full frame is 2 fields")
     frames_input = input("Frame count: ").strip()
@@ -147,7 +151,13 @@ def main():
     is_video = ext in ('.mp4', '.avi', '.mov', '.mkv') and (cv2 is not None)
     frames_rgb = []
 
-    sys_name = "PAL" if cvbsgen.IS_PAL else "NTSC"
+    if cvbsgen.IS_SECAM:
+        sys_name = "SECAM"
+    elif cvbsgen.IS_PAL:
+        sys_name = "PAL"
+    else:
+        sys_name = "NTSC"
+
     if is_video:
         print(f"Resampling to {cvbsgen.TARGET_FPS:.6f} fps")
         frames_rgb = load_frames(file_path)

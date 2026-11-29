@@ -89,3 +89,7 @@ IRE_SYNC  = int(round(127-(0.3*128)))
 ### PAL full frame and video example
 ![Frame](examples/frame_pal_source_ar43_1_pal2.png)  
 <img width="720" height="576" alt="ezgif-1353e1ff719a1777" src="https://github.com/user-attachments/assets/252796f6-fe87-4482-9089-397bab363b9d" />
+
+### SECAM full frame and video example
+![Frame](examples/frame_ntsc_source_ar43_1_secam2.png)  
+<img width="720" height="576" alt="ezgif-2f7514b6eaedcecb" src="https://github.com/user-attachments/assets/fe81c8ab-89db-4402-b6aa-80551cad81f4" />

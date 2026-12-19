@@ -22,7 +22,7 @@ This project also includes a free PCM/IMA ADPCM encoder so it doesn't rely on FF
 ## Usage
 This encoder (cvbsgen.py) comes with a tool (encodingtool.py) that takes videos or pictures and generates a signal. But frames can be generated manually:
 
-First, set your desired video syster:
+First, set your desired video system:
 ```
 cvbsgen.set_video_system(pal=False, secam=False) #NTSC
 cvbsgen.set_video_system(pal=True) #PAL
